@@ -1,0 +1,15 @@
+#terraform
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+crash.*.log
+
+#python
+__pycache__/
+*.pyc
+.venv/
+
+#macOS
+.DS_Store
