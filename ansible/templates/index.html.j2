@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>NET2008 PA3 - Log Report</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            margin: 50px;
+        }
+
+        .report {
+            background-color: white;
+            padding: 30px;
+            max-width: 600px;
+            margin: auto;
+            border-radius: 10px;
+        }
+
+        h1 {
+            color: #17365d;
+        }
+
+        a {
+            color: #2563eb;
+        }
+    </style>
+</head>
+<body>
+    <div class="report">
+        <h1>Log Analysis Report</h1>
+        <p>NET2008 - Practical Assessment 3</p>
+        <h2>Student {{ student_id_last4 }}</h2>
+        <p>Total requests: {{ total_requests }}</p>
+
+        <h3>Available Reports</h3>
+        <ul>
+            <li><a href="/summary.json">JSON Report</a></li>
+            <li><a href="/summary.xml">XML Report</a></li>
+        </ul>
+    </div>
+</body>
+</html>
